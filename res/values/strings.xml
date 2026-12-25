@@ -1,0 +1,6 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_name">WiFi代理开关</string>
+    <string name="tile_label">WiFi代理</string>
+    <string name="module_description">按 Wi-Fi 记忆代理配置，并在通知栏快捷设置中一键开关。</string>
+</resources>
